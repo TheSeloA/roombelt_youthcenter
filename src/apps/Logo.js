@@ -3,7 +3,7 @@ import PropTypes from "prop-types";
 import styled from "styled-components";
 
 const Icon = styled.span`
-  background: #467fcf;
+  background: #3c7bd4ff;
   color: white;
   border-radius: 0.3em;
   display: inline-block;
@@ -13,7 +13,7 @@ const Icon = styled.span`
   line-height: 1em;
   margin-right: 0.05em;
   text-align: center;
-  font-weight: 300;
+  font-weight: 250;
 `;
 
 const Name = styled.span`
